@@ -1,0 +1,10 @@
+com/datadashboard/usage/UsageConfiguration.class
+com/datadashboard/usage/UsageDataset$Key.class
+com/datadashboard/usage/UsageController.class
+com/datadashboard/usage/UsageDataset$ServiceSummary.class
+com/datadashboard/usage/UsageDataset$Response.class
+com/datadashboard/usage/UsageDataset$Notice.class
+com/datadashboard/usage/UsageDataset$Row.class
+com/datadashboard/usage/UsageDataset.class
+com/datadashboard/usage/UsageDataset$Metrics.class
+com/datadashboard/usage/DashboardApplication.class
